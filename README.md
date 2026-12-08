@@ -1,5 +1,5 @@
 # MVP — Análise Exploratória e Pré-Processamento: Air Quality (UCI) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/) ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1bGOSNj9gGRmxaNTd6J3GLkDM8wd0Bd9I?usp=sharing) ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green) 
 
 --- 
 
